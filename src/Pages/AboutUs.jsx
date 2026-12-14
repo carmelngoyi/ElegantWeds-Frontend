@@ -44,7 +44,7 @@ const AboutUs = () => {
             />
           </div>
           <div className="bio-text-column">
-            <p className="founder-name">Jeanette Suzanne</p>
+            <p className="founder-name">Carmel J. Suzanne</p>
             <h3 className="founder-quote">CREATOR OF QUALITY DESIGNS AND THINKER OF FRESH IDEAS.</h3>
           </div>
         </div>
@@ -55,7 +55,7 @@ const AboutUs = () => {
           <h2 className="section-title">& A LITTLE MORE</h2>
           <div className="content-columns">
             <div className="column bio-column">
-              <p>Jeanette Suzanne, the founder and creative soul behind <strong>Mariés Elégants</strong>. As a hands-on creative fashion designer in the South African industry, she captures the individuality that all brides hope to express. Jeanette created Mariés Elégants Bridal Couture out of a sincere passion for the bridal industry and an unwavering belief that the bridal gown shopping experience should be special, peaceful, and an unforgettable experience from start to finish.</p>
+              <p>Carmel Suzanne, the founder and creative soul behind <strong>Mariés Elégants</strong>. As a hands-on creative fashion designer in the South African industry, she captures the individuality that all brides hope to express. Suzanne created Mariés Elégants Bridal Couture out of a sincere passion for the bridal industry and an unwavering belief that the bridal gown shopping experience should be special, peaceful, and an unforgettable experience from start to finish.</p>
               <p>With our fashion designing skills and creativity, we create beautiful wedding dresses which reflect each bride's unique personality.</p>
               <p className="quote">"I travel the world in search of emerging designers, beautiful fabrics made with superior craftsmanship, and exclusive curated designs and styles. Together with our fashion skills and creativity, we create beautiful wedding dresses which reflect each bride's unique personality. My team and I at <strong>Mariés Elégants Bridal</strong> understand that selecting your wedding gown is a very exciting and nervous time for a bride to be. With this in mind, my focus is to ensure that our bridal experience is truly inspirational, unique and one you will remember forever, offering you only the <strong>best quality wedding dresses</strong> and showcasing you the art of luxury couture in a creative and intimate studio environment."</p>
             </div>
